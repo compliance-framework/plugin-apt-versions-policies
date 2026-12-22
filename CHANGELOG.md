@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.4](https://github.com/compliance-framework/plugin-apt-versions-policies/compare/v0.5.3...v0.5.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#18](https://github.com/compliance-framework/plugin-apt-versions-policies/issues/18)) ([21a107d](https://github.com/compliance-framework/plugin-apt-versions-policies/commit/21a107d420081d5765415bfe877e407019a64c3c))
+
 ## [0.5.3](https://github.com/compliance-framework/plugin-apt-versions-policies/compare/v0.5.2...v0.5.3) (2026-12-02)
 
 
